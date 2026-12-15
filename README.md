@@ -42,12 +42,9 @@ Merged fixes in tools other people depend on, including
 [tox](https://github.com/tox-dev/tox/pull/4041),
 [pnpm](https://github.com/pnpm/pnpm/pull/14019),
 [testify](https://github.com/stretchr/testify/pull/1938),
-[zarr-python](https://github.com/zarr-developers/zarr-python/pull/4279),
 [anndata](https://github.com/scverse/anndata/pull/2613),
-[commitlint](https://github.com/conventional-changelog/commitlint/pulls?q=is%3Apr+author%3Adylanpulver+is%3Amerged),
 [pipecat](https://github.com/pipecat-ai/pipecat/pull/5392),
-[watchexec](https://github.com/watchexec/watchexec/pull/1085),
-[skrub](https://github.com/skrub-data/skrub/pull/2250) and
+[watchexec](https://github.com/watchexec/watchexec/pull/1085) and
 [TruLens](https://github.com/truera/trulens/pull/2710).
 
 Most started from reading source rather than an issue tracker, and the scanners are public in [dead-tests](https://github.com/dylanpulver/dead-tests): a formatter that silently
