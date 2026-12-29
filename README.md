@@ -1,8 +1,9 @@
 # Hey, I'm Dylan 👋
 
-**Software engineer and entrepreneur.** I build platforms end to end: the schema, the money
-movement, the security policies, the apps, the deploys. The engineering decisions behind
-that work are written out at [dylanpulver.com](https://dylanpulver.com).
+**Entrepreneur and engineer.** I bring ideas to life, and build them to last. I build
+platforms end to end: the schema, the money movement, the security policies, the apps, the
+deploys. The engineering decisions behind that work are written out at
+[dylanpulver.com](https://dylanpulver.com).
 
 - 🔭 Current focus: **agentic AI systems** — AI that takes actions and completes work,
   not just answers questions
